@@ -1,0 +1,4 @@
+pygame>=2.0.0
+sounddevice>=0.4.6
+numpy>=1.20.0
+# On Windows you may need the portaudio binaries which pip will usually provide via sounddevice
